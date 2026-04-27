@@ -9,7 +9,7 @@ pinned: false
 license: mit
 ---
 
-# COVID Insight: Multi-Source COVID-19 Data Science Project
+# COVID Insight: Multi-Source COVID-19 Data Analysis
 
 This repository presents a full data science workflow built on global COVID-19 data. It combines data cleaning, feature engineering, exploratory analysis, KPI construction, and interactive storytelling in a single project that is ready to showcase on GitHub.
 
