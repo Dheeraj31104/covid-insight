@@ -1,0 +1,38 @@
+# Raw CSVs at project root — replaced by parquet under data/ for deployment
+/compact.csv
+/covax.csv
+/excess_mortality.csv
+/excess_mortality_economist.csv
+/google_mobility.csv
+/hospital.csv
+/oxcgrt_policy.csv
+/testing.csv
+/tracking_r.csv
+/vaccinations_age.csv
+/vaccinations_global.csv
+/vaccinations_manufacturer.csv
+/vaccinations_us.csv
+/yougov_composite.csv
+
+# Cleaned CSV duplicates of the parquet files (only used by analysis notebooks)
+/output/eda/cleaned/
+
+# Old dark-theme dashboard PNGs — superseded by dashboard_light/
+/output/figures/dashboard/
+
+# Local caches and editor cruft
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+.mplconfig/
+.venv/
+venv/
+.env
+.vendor/
+
+# Auto-generated PDF (re-buildable from illustrated_report.md)
+/output/illustrated_report.pdf
+/output/.report_style.css
+/output/.regenerate_dashboard_light.py
